@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import { 
   ChevronRight, Shield, FileText, Users, CreditCard, Gavel, 
-  AlertTriangle, Lock, Globe, Mail, Phone, MapPin, ExternalLink,
+  AlertTriangle, Lock, Globe, Phone, MapPin,
   Scale, UserCheck, DollarSign, BookOpen, Ban, RefreshCw
 } from 'lucide-react';
 import Header from '@/components/header';

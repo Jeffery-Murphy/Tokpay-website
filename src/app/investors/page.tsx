@@ -1,6 +1,6 @@
 "use client"
 import React, { useState, useEffect } from 'react';
-import { TrendingUp, Calendar, Download, Users, DollarSign, BarChart3, FileText, Mail, Phone, ExternalLink, ChevronRight, Play, ArrowUp, ArrowDown, Minus, Building, Globe, Shield, Target, Zap, Award, PieChart, Activity, TrendingDown } from 'lucide-react';
+import { TrendingUp, Calendar, Download, Users, FileText, Mail, Phone, ExternalLink, ChevronRight, Play, ArrowUp, ArrowDown, Minus, Building, Globe, Shield, Target, Zap, Award } from 'lucide-react';
 import Footer from '@/components/footer';
 import Header from '@/components/header';
 import SvgSqaureBoxes from '@/components/svg-sqaure-boxes';
@@ -23,19 +23,7 @@ const InvestorRelations = () => {
     { label: 'Net Income (Q3)', value: '$18.4M', change: '+67.1%', trend: 'up' },
     { label: 'Operating Margin', value: '14.5%', change: '+2.1%', trend: 'up' }
   ];
-
-  const stockData = [
-    { month: 'Jan', price: 45.20 },
-    { month: 'Feb', price: 48.75 },
-    { month: 'Mar', price: 52.30 },
-    { month: 'Apr', price: 49.80 },
-    { month: 'May', price: 56.45 },
-    { month: 'Jun', price: 61.20 },
-    { month: 'Jul', price: 58.90 },
-    { month: 'Aug', price: 64.15 },
-    { month: 'Sep', price: 67.40 }
-  ];
-
+  
   const reports = [
     {
       title: 'Q3 2025 Earnings Report',

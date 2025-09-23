@@ -1,11 +1,10 @@
 "use client"
 import React, { useState, useEffect } from 'react';
 import { 
-  Send, Coins, TrendingUp, Wallet, Shield, Zap, Globe, Users, 
-  ArrowRight, CheckCircle, Star, Clock, DollarSign, CreditCard, 
-  Smartphone, Building, Target, Award, Lock, Eye, PlayCircle,
-  BarChart3, PieChart, Activity, Banknote, Calculator,
-  Phone, Mail, ChevronRight, ExternalLink, MessageCircle
+  Send, TrendingUp, Shield, Users, 
+  ArrowRight, CheckCircle, Star,
+  Smartphone, Award, PlayCircle,
+  Phone, Mail, ExternalLink, MessageCircle
 } from 'lucide-react';
 import Footer from '@/components/footer';
 import SvgSqaureBoxes from '@/components/svg-sqaure-boxes';
@@ -13,7 +12,7 @@ import Header from '@/components/header';
 
 const ProductsServices = () => {
   const [activeProduct, setActiveProduct] = useState('cross-border');
-  const [scrollY, setScrollY] = useState(0);
+  const [_, setScrollY] = useState(0);
 
   useEffect(() => {
     const handleScroll = () => setScrollY(window.scrollY);
@@ -68,76 +67,6 @@ const ProductsServices = () => {
     },
   ];
 
-  const businessServices = [
-    {
-      title: 'Enterprise Payment Solutions',
-      description: 'Streamline business payments with our API-first platform',
-      icon: Building,
-      features: ['Bulk payment processing', 'API integration', 'Multi-currency accounts', 'Compliance reporting']
-    },
-    {
-      title: 'Merchant Services',
-      description: 'Accept payments from customers worldwide',
-      icon: CreditCard,
-      features: ['Payment gateway', 'QR code payments', 'E-commerce integration', 'Settlement in multiple currencies']
-    },
-    {
-      title: 'Treasury Management',
-      description: 'Optimize cash flow and liquidity management',
-      icon: BarChart3,
-      features: ['Cash pooling', 'FX hedging', 'Liquidity forecasting', 'Investment advisory']
-    },
-    {
-      title: 'White Label Solutions',
-      description: 'Launch your own fintech platform with our infrastructure',
-      icon: Award,
-      features: ['Complete platform licensing', 'Customizable branding', 'Regulatory support', 'Technical integration']
-    }
-  ];
-
-  const pricingPlans = [
-    {
-      name: 'Personal',
-      price: 'Free',
-      description: 'Perfect for individuals',
-      features: [
-        'Send up to $1,000/month',
-        'Basic cryptocurrency trading',
-        'Digital wallet access',
-        'Standard customer support',
-        'Mobile app access'
-      ],
-      popular: false
-    },
-    {
-      name: 'Premium',
-      price: '$9.99/month',
-      description: 'Enhanced features for power users',
-      features: [
-        'Send up to $10,000/month',
-        'Advanced trading tools',
-        'Treasury Bill investments',
-        'Priority customer support',
-        'Premium exchange rates',
-        'Detailed analytics'
-      ],
-      popular: true
-    },
-    {
-      name: 'Business',
-      price: 'Custom',
-      description: 'Tailored solutions for businesses',
-      features: [
-        'Unlimited transaction limits',
-        'API access',
-        'Bulk payment processing',
-        'Dedicated account manager',
-        'Custom integrations',
-        'White-label options'
-      ],
-      popular: false
-    }
-  ];
 
   const ProductCard = ({ product, isActive, onClick }:any) => {
     const IconComponent = product.icon;

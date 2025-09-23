@@ -4,10 +4,6 @@ import {
   Phone,
   Mail,
   MapPin,
-  Linkedin,
-  Twitter,
-  Youtube,
-  ExternalLink,
   Send,
   User,
   MessageCircle
@@ -18,7 +14,6 @@ import SvgSqaureBoxes from "@/components/svg-sqaure-boxes";
 import Footer from "@/components/footer";
 
 const Contact = () => {
-  const router = useRouter();
   const [formData, setFormData] = useState({
     name: "",
     email: "",

@@ -1,6 +1,6 @@
 "use client"
 import React, { useState, useEffect } from 'react';
-import { ChevronRight, Shield, Eye, Lock, Globe, FileText, Cookie, Phone, Mail, MapPin, ExternalLink } from 'lucide-react';
+import { ChevronRight, Shield, Eye, Lock, Globe, FileText, Cookie, Phone, Mail, ExternalLink } from 'lucide-react';
 import Footer from '@/components/footer';
 import Header from '@/components/header';
 import SvgSqaureBoxes from '@/components/svg-sqaure-boxes';

@@ -1,34 +1,7 @@
 "use client";
-import React, { useState, useEffect } from "react";
+import React from "react";
 import {
-  ChevronDown,
-  Menu,
-  X,
-  CircleArrowOutUpRight,
-  BarChart3,
   Shield,
-  Users,
-  Earth,
-  Star,
-  TrendingUp,
-  Database,
-  Network,
-  CircleDollarSignIcon,
-  WalletMinimal,
-  Blend,
-  Award,
-  ChartNoAxesCombined,
-  Lock,
-  Zap,
-  Eye,
-  Phone,
-  Mail,
-  MapPin,
-  Linkedin,
-  Twitter,
-  Youtube,
-  ExternalLink,
-  Calendar,
   Target,
   Gem,
   HeartHandshake,
@@ -37,12 +10,9 @@ import {
   Building2,
   Rocket,
   CheckCircle2,
-  ArrowRight,
-  BookOpen,
-  GraduationCap,
-  Code2,
   Lightbulb,
-  HandCoins
+  HandCoins,
+  Star
 } from "lucide-react";
 import { useRouter } from "next/navigation";
 import Header from "@/components/header";
@@ -50,65 +20,6 @@ import SvgSqaureBoxes from "@/components/svg-sqaure-boxes";
 import Footer from "@/components/footer";
 
 const About = () => {
-  const router = useRouter();
-
-
-  // Team data
-  const teamMembers = [
-    {
-      name: "Alex Reynolds",
-      role: "CEO & Founder",
-      bio: "Former Goldman Sachs MD with 15+ years in fintech and blockchain.",
-      image: "/team/ceo.jpg"
-    },
-    {
-      name: "Sarah Chen",
-      role: "CTO",
-      bio: "Ex-Google engineer specializing in blockchain infrastructure and security.",
-      image: "/team/cto.jpg"
-    },
-    {
-      name: "Michael Okonjo",
-      role: "Chief Compliance Officer",
-      bio: "Regulatory expert with deep experience in international finance law.",
-      image: "/team/compliance.jpg"
-    },
-    {
-      name: "Elena Rodriguez",
-      role: "Head of Product",
-      bio: "Product visionary with track record of building successful fintech platforms.",
-      image: "/team/product.jpg"
-    }
-  ];
-
-  // Timeline data
-  const timelineData = [
-    {
-      year: "",
-      title: "Transparency",
-      description: ""
-    },
-    {
-      year: "",
-      title: "Security",
-      description: ""
-    },
-    {
-      year: "",
-      title: "Global Access",
-      description: ""
-    },
-    {
-      year: "",
-      title: "Excellence",
-      description: ""
-    },
-    {
-      year: "",
-      title: "Trust",
-      description: ""
-    }
-  ];
 
   // Values data
   const values = [
@@ -322,30 +233,6 @@ const About = () => {
       </div>
       </section>
 
-      <style jsx>{`
-        @keyframes spin-slow {
-          from {
-            transform: rotate(0deg);
-          }
-          to {
-            transform: rotate(360deg);
-          }
-        }
-        .animate-spin-slow {
-          animation: spin-slow 20s linear infinite;
-        }
-        @keyframes spin-reverse {
-          from {
-            transform: rotate(360deg);
-          }
-          to {
-            transform: rotate(0deg);
-          }
-        }
-        .animate-spin-reverse {
-          animation: spin-reverse 25s linear infinite;
-        }
-      `}</style>
     </div>
   );
 };
